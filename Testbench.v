@@ -99,7 +99,7 @@ module tb_Approx_8x8_multi_M1;
         $display("==================================================");
 
         if (error_count == 0)
-            $display("NOTE: Zero mismatches means either the sweep didn't run correctly, or this build is behaving as an exact multiplier — double check DUT instantiation if you expected approximation error.");
+            $display("NOTE: Zero mismatches means either the sweep didn't run correctly, or this build is behaving as an exact multiplier.");
 
         $finish;
     end
