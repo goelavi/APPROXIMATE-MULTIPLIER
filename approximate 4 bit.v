@@ -31,7 +31,7 @@ assign P3_0 = PP0[3] | PP3[0];
 assign G2_1 = PP1[2] & PP2[1];
 assign G3_0 = PP0[3] & PP3[0];
 
-assign P[3] = ~c2 | P2_1 | P3_0;
+assign P[3] = c2 | P2_1 | P3_0;
 assign c3   = (c2 & (G3_0 | G2_1)) | (P2_1 & P3_0);
 
 assign P3_1 = PP1[3] | PP3[1];
